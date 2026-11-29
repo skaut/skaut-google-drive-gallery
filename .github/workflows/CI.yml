@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup PHP"
         uses: shivammathur/setup-php@2.40.0
@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup PHP"
         uses: shivammathur/setup-php@2.40.0
@@ -39,7 +39,7 @@ jobs:
           coverage: none
 
       - name: "Cache Composer dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.composer/cache"
           key: >-
@@ -54,7 +54,7 @@ jobs:
           composer install -n --prefer-dist
 
       - name: "Cache NPM dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.npm"
           key: >-
@@ -77,7 +77,7 @@ jobs:
           npm run check
 
       - name: "Upload artifact"
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@v7.0.2
         with:
           name: "build-artifact"
           path: dist
@@ -90,7 +90,7 @@ jobs:
       php-extensions: ast
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Setup PHP extension caching"
         id: extcache
@@ -101,7 +101,7 @@ jobs:
           key: php-extensions-${{ runner.os }}-${{ env.cache-version }}
 
       - name: "Cache extensions"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: ${{ steps.extcache.outputs.dir }}
           key: ${{ steps.extcache.outputs.key }}
@@ -115,7 +115,7 @@ jobs:
           coverage: none
 
       - name: "Cache Composer dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.composer/cache"
           key: >-
@@ -130,7 +130,7 @@ jobs:
           composer install -n --prefer-dist
 
       - name: "Cache NPM dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.npm"
           key: >-
@@ -145,7 +145,7 @@ jobs:
           npm ci
 
       - name: "Download build artifact"
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@v8.0.2
         with:
           name: "build-artifact"
           path: dist
@@ -175,7 +175,7 @@ jobs:
           MYSQL_ALLOW_EMPTY_PASSWORD: "yes"
     steps:
       - name: "Checkout"
-        uses: actions/checkout@v7
+        uses: actions/checkout@v7.0.1
 
       - name: "Install SVN"
         uses: awalsh128/cache-apt-pkgs-action@v1.6.3
@@ -190,7 +190,7 @@ jobs:
           coverage: pcov
 
       - name: "Cache Composer dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.composer/cache"
           key: >-
@@ -213,7 +213,7 @@ jobs:
           composer update -n --prefer-dist
 
       - name: "Cache NPM dependencies"
-        uses: actions/cache@v6
+        uses: actions/cache@v6.1.0
         with:
           path: "~/.npm"
           key: >-
@@ -228,7 +228,7 @@ jobs:
           npm ci
 
       - name: "Download build artifact"
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@v8.0.2
         with:
           name: "build-artifact"
           path: dist
@@ -253,13 +253,13 @@ jobs:
     needs: build
     steps:
       - name: "Download build artifact"
-        uses: actions/download-artifact@v8
+        uses: actions/download-artifact@v8.0.2
         with:
           name: "build-artifact"
           path: skaut-google-drive-gallery
 
       - name: "Run plugin check"
-        uses: wordpress/plugin-check-action@v1
+        uses: wordpress/plugin-check-action@v1.1.9
         with:
           build-dir: skaut-google-drive-gallery
           ignore-codes: |
