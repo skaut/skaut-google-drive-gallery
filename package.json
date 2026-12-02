@@ -80,7 +80,7 @@
     "@eslint/markdown": "^9.0.0",
     "@types/imagesloaded": "^4.1.7",
     "@types/jquery": "^4.0.1",
-    "@types/react": "^19.0.0",
+    "@types/react": "^19.3.3",
     "@wordpress/block-editor": "^20.0.0",
     "@wordpress/blocks": "^17.1.0",
     "@wordpress/components": "^45.0.0",
