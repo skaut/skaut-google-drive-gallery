@@ -105,7 +105,7 @@ jobs:
           sed -n '/=\s\?${{ steps.version.outputs.VERSION }}\s\?=/{:a;n;/=.*/b;p;ba}' dist/readme.txt > body.md
 
       - name: "Create a GitHub release"
-        uses: softprops/action-gh-release@v3.0.4
+        uses: softprops/action-gh-release@v3.0.5
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           name: Version ${{ steps.version.outputs.VERSION }}
