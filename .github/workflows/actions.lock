@@ -10,7 +10,7 @@ workflows:
         - 'actions/upload-artifact@v7.0.2'
         - 'awalsh128/cache-apt-pkgs-action@v2.0.3'
         - 'codecov/codecov-action@v7.1.1'
-        - 'shivammathur/cache-extensions@1.15.12'
+        - 'shivammathur/cache-extensions@1.15.13'
         - 'shivammathur/setup-php@2.40.0'
         - 'wordpress/plugin-check-action@v1.1.9'
     '.github/workflows/asset-update.yml':
@@ -99,9 +99,9 @@ dependencies:
         commit: 'sha1-ad984534de44a9489a53aefd81eb77f87c70dc60'
         owner_id: 46869826
         repo_id: 240192823
-    'shivammathur/cache-extensions@1.15.12':
-        ref: '1.15.12'
-        commit: 'sha1-0769e8b0c165c62888174c0fe66557ca1616ae45'
+    'shivammathur/cache-extensions@1.15.13':
+        ref: '1.15.13'
+        commit: 'sha1-566a4203069e7a8ec65272359982486cf59ce81c'
         owner_id: 1571086
         repo_id: 240154559
     'shivammathur/setup-php@2.40.0':
