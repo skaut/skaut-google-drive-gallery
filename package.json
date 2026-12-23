@@ -89,7 +89,7 @@
     "@wordpress/env": "^12.3.0",
     "@wordpress/eslint-plugin": "^29.0.0",
     "@wordpress/shortcode": "^5.3.0",
-    "@wordpress/stylelint-config": "^27.3.0",
+    "@wordpress/stylelint-config": "^28.0.1",
     "browserslist": "^4.29.6",
     "doiuse": "^6.0.6",
     "es-check": "^9.9.2",
