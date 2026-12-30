@@ -90,7 +90,7 @@
     "@wordpress/eslint-plugin": "^30.0.1",
     "@wordpress/shortcode": "^5.3.0",
     "@wordpress/stylelint-config": "^28.0.1",
-    "browserslist": "^4.29.6",
+    "browserslist": "^4.30.0",
     "doiuse": "^6.0.6",
     "es-check": "^9.9.2",
     "eslint": "^10.17.0",
